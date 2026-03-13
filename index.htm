@@ -1,4 +1,90 @@
-<html>
-<head><title>Cryptogram Maker</title></head>
-<body></body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cryptogram Index</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            padding: 2rem; 
+            background-color: #fdfaf0; 
+            color: #333;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 { 
+            border-bottom: 2px solid #eee;
+            padding-bottom: 1rem;
+            margin-top: 0;
+            color: #2c3e50;
+        }
+        ul { list-style: none; padding: 0; }
+        li { 
+            margin-bottom: 1rem; 
+            padding: 1rem;
+            border: 1px solid #eee;
+            border-radius: 4px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        li:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            border-color: #007bff;
+        }
+        a { 
+            text-decoration: none; 
+            color: #007bff; 
+            font-weight: bold; 
+            font-size: 1.2rem; 
+            display: block;
+        }
+        a:hover { color: #0056b3; }
+        .meta { 
+            color: #7f8c8d; 
+            font-size: 0.9rem; 
+            margin-top: 0.5rem;
+            display: flex;
+            gap: 1rem;
+        }
+        .tag {
+            background: #e9ecef;
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Cryptogram Puzzles</h1>
+        <ul>
+            <li>
+                <a href="2026-03-13-11-43-28-cryptogram-cc-quotes.html">cc-quotes</a>
+                <div class="meta">
+                    <span>Published: 2026-03-13</span>
+                    <span class="tag">Cryptogram</span>
+                </div>
+            </li>
+            <li>
+                <a href="2026-03-07-10-26-41-cryptogram-iwd-quotes.html">iwd-quotes</a>
+                <div class="meta">
+                    <span>Published: 2026-03-07</span>
+                    <span class="tag">Cryptogram</span>
+                </div>
+            </li>
+        </ul>
+    </div>
+</body>
 </html>
